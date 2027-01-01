@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://unifit-health.vercel.app"><strong>Open the live app</strong></a> ·
-  <a href="https://youtu.be/z8RV4mwszMc"><strong>Watch the demo</strong></a> ·
-  <a href="https://www.youtube.com/shorts/ZnHrg56Uiic"><strong>See the Short</strong></a>
+  <a href="https://unifit-health.vercel.app"><img src="https://img.shields.io/badge/Live_app-28b34b?style=for-the-badge&logo=vercel&logoColor=white" alt="Live app"></a>
+  <a href="https://youtu.be/z8RV4mwszMc"><img src="https://img.shields.io/badge/Full_demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Full demo"></a>
+  <a href="https://www.youtube.com/shorts/ZnHrg56Uiic"><img src="https://img.shields.io/badge/Watch_the_Short-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the Short"></a>
 </p>
 
 Breakfast was skipped, lunch was whatever the canteen had, and your back hurts from six hours at a laptop. Most trackers want you to type all of that in. UniFit Health was my try at something a student would actually use: take a photo of the plate, tap once for a glass of water, describe the ache, and get on with the day.
