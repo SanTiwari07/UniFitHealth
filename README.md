@@ -1,73 +1,65 @@
-#  UniFit Health – Student Wellness OS
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react" height="55" alt="React Logo" />
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vercel" height="55" alt="Vercel Logo" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Gemini%203%20Pro-AI%20Studio-blue?style=for-the-badge&logo=google" height="55" alt="Gemini Logo" />
+  <img src="docs/images/banner.webp" width="100%" alt="UniFit Health, shown on three phones: the week's calories, today's summary and the week's steps">
 </p>
 
-UniFit Health is an AI-powered health and wellness tracker designed specifically for college students. It brings water tracking, calorie counting, steps monitoring, gym logging, posture analysis and personalized health insights into one simple and beautiful app. The project uses **Gemini 3 Pro multimodal AI**, built with the help of **Google AI Studio**, to analyze food photos, body posture images and daily activity to deliver clear, meaningful recommendations.
+<h1 align="center">UniFit Health</h1>
 
-This project is deployed seamlessly on **Vercel** for fast, reliable, production-ready performance.
+<p align="center">
+  <strong>Food, water, steps, workouts and aches, in one app made for college students.</strong><br>
+  Answer six quick questions, get daily targets, then track your day against them.
+</p>
 
----
+<p align="center">
+  <a href="https://unifit-health.vercel.app"><strong>Open the live app</strong></a> ·
+  <a href="https://youtu.be/z8RV4mwszMc"><strong>Watch the demo</strong></a> ·
+  <a href="https://www.youtube.com/shorts/ZnHrg56Uiic"><strong>See the Short</strong></a>
+</p>
 
-##  Features
+Breakfast was skipped, lunch was whatever the canteen had, and your back hurts from six hours at a laptop. Most trackers want you to type all of that in. UniFit Health was my try at something a student would actually use: take a photo of the plate, tap once for a glass of water, describe the ache, and get on with the day.
 
-### **Welcome & Onboarding**
-Users log in with Google and answer basic questions about their diet, weight goals, routine and lifestyle.  
-Gemini generates a personalized health plan.
+<p align="center">
+  <a href="https://youtu.be/z8RV4mwszMc"><img src="docs/images/watch-demo.webp" width="100%" alt="Play the full UniFit Health demo on YouTube, 4 minutes"></a>
+</p>
 
-### **Dashboard**
-A clean overview of daily steps, water intake, calories in/out, gym minutes and AI health summary.
+## How a day works
 
-### **MealScan**
-Upload a food photo and get calories, macros, health rating and personalized advice powered by Gemini 3 Pro Vision.
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="docs/images/goal.webp" alt="Goal question with four choices: lose weight, maintain weight, gain muscle, gain weight"><br><strong>1. Say who you are.</strong> Weight, height, goal, target weight, diet and how much you move.</td>
+    <td width="33%" valign="top"><img src="docs/images/plan.webp" alt="Plan screen with targets of 2200 calories, 2.5 litres of water, 100 grams of protein and 8,000 steps"><br><strong>2. Get your targets.</strong> Calories, water, protein and steps for each day.</td>
+    <td width="33%" valign="top"><img src="docs/images/dashboard.webp" alt="Today's summary with cards for calories, steps, hydration and activity"><br><strong>3. See your day.</strong> One screen for everything. Tap a card for its details.</td>
+  </tr>
+</table>
 
-### **HydraAI**
-Track water intake using quick buttons or custom input.  
-Smart hydration recommendations automatically adapt to user activity.
+## What you can track
 
-### **PainScan**
-Upload a posture or body photo to detect possible muscle strain, pain severity and recovery tips.
+<table>
+  <tr>
+    <td width="25%" valign="top"><img src="docs/images/mealscan.webp" alt="MealScan screen asking for a photo of a meal, with a second tab for a menu or fridge"><br><strong>Food.</strong> Photograph a meal for its calories and macros, or a menu or fridge for what to pick.</td>
+    <td width="25%" valign="top"><img src="docs/images/water.webp" alt="A water bottle filled to 50 percent, with buttons for 100, 150 and 250 ml"><br><strong>Water.</strong> Tap a size and the bottle fills towards your goal.</td>
+    <td width="25%" valign="top"><img src="docs/images/workout.webp" alt="Choose Activity screen with running, cycling, gym, walking, yoga and swimming"><br><strong>Workouts.</strong> Pick one of nine activities, start the timer and save the session.</td>
+    <td width="25%" valign="top"><img src="docs/images/painscan.webp" alt="PainScan screen with a body outline, a box to describe the pain and an optional photo"><br><strong>Aches.</strong> Describe the pain, add a photo if you like, and get stretches and a clear "see a doctor" when needed.</td>
+  </tr>
+</table>
 
-### **GymTrack & WorkoutHistory**
-Log workouts and review progress and consistency over time.
+Calories, water, steps and workouts each have a history screen, and the whole app has a dark mode.
 
-### **CalorieHistory & HydrationHistory**
-Visual graphs showing daily and weekly calorie and hydration trends.
+## Good to know
 
-### **StepsHistory**
-Simple chart showing step patterns throughout the week.
+- **The live app has no AI key.** You can look around, log water and time a workout there. MealScan and PainScan need a Gemini key to answer, and the plan falls back to fixed starter targets. The screenshots on this page were taken the same way.
+- **It starts with sample data.** The steps, meals, workouts and past days you see first are examples. There is no step counter, and running distance is worked out from time, not GPS.
+- **Nothing is saved.** There are no accounts. Refresh the page and it starts again.
+- **Scans go to Google.** When a key is set, your photo and text are sent to Gemini.
+- **It is not medical advice.** See a doctor about real pain.
 
-### **ProfileSettings**
-Update personal details, goals and preferences anytime.
+## Built with
 
----
+React, TypeScript, Vite, Tailwind CSS and Recharts, hosted on Vercel. Gemini 2.5 Flash writes the plan and reads meals and menus. Gemini 3 Pro handles PainScan. I built it with help from Google AI Studio.
 
-## 🛠 Tech Stack
-
-- **Frontend:** React / TypeScript  
-- **UI:** TailwindCSS, premium vector icons  
-- **AI:** Gemini 3 Pro via Google AI Studio (multimodal vision + text)  
-- **Backend:** Firebase Auth + Firestore *(optional)*  
-- **Deployment:** Vercel  
-
----
-
-## 🔧 How It Works
-
-1. User logs in  
-2. Completes onboarding  
-3. Gemini creates personalized calorie and water targets  
-4. User tracks meals, water, steps and workouts  
-5. AI provides daily summaries and actionable insights  
-6. MealScan and PainScan enhance the experience with multimodal AI understanding  
-
----
+This project is finished and archived. Thank you for stopping by.
 
 ## Licence
 
 © 2026 Sanskar Tiwari. All rights reserved. You may view this project, but you need my written permission to use any part of it. See [LICENSE](LICENSE).
+
+<p align="center"><br><img src="docs/images/logo.svg" width="48" alt=""><br><sub><b>UniFit Health</b> · Made by <a href="https://santiwari07.github.io">Sanskar Tiwari</a></sub></p>
